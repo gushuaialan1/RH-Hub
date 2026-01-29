@@ -1,0 +1,14 @@
+{
+  "name": "rh-hub-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "RunningHub middleware client SDK",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

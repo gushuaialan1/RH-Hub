@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RH-Hub Frontend</title>
+    <link rel="stylesheet" href="./styles.css?v=20260128" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand__mark">RH</div>
+          <div>
+            <div class="brand__title">RH-Hub Console</div>
+            <div class="brand__subtitle">Middleware + Batch Orchestration</div>
+          </div>
+        </div>
+        <div class="topbar__actions">
+          <button id="themeToggle" class="btn ghost">切换主题</button>
+          <a class="btn primary" href="#batch">批处理任务</a>
+        </div>
+      </header>
+
+      <main class="grid">
+        <section class="panel" id="connection">
+          <div class="panel__header">
+            <h2>连接配置</h2>
+            <p>指向 RH-Hub 中间件</p>
+          </div>
+          <div class="panel__body">
+            <label class="field">
+              <span>Base URL</span>
+              <input id="baseUrl" type="text" value="http://localhost:8787" />
+            </label>
+            <label class="field">
+              <span>API Key</span>
+              <input id="apiKey" type="password" placeholder="sk-..." />
+            </label>
+            <label class="field">
+              <span>WebApp ID</span>
+              <input id="webappId" type="text" placeholder="123456" />
+            </label>
+            <div class="inline">
+              <button id="checkHealth" class="btn">健康检查</button>
+              <button id="loadNodes" class="btn primary">加载节点</button>
+            </div>
+            <div id="healthStatus" class="status"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="nodeList">
+          <div class="panel__header">
+            <h2>节点列表</h2>
+            <p>从 RunningHub 拉取的节点配置</p>
+          </div>
+          <div class="panel__body scroll">
+            <div id="nodesEmpty" class="empty">暂无节点，请先加载</div>
+            <div id="nodesContainer" class="nodes"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="parameters">
+          <div class="panel__header">
+            <h2>参数编辑</h2>
+            <p>支持图片/音频/视频/文本/数值/列表/开关</p>
+          </div>
+          <div class="panel__body scroll">
+            <div id="paramsEmpty" class="empty">暂无参数，请先加载节点</div>
+            <div id="paramsContainer" class="nodes"></div>
+          </div>
+        </section>
+
+        <section class="panel" id="batch">
+          <div class="panel__header">
+            <h2>批处理任务</h2>
+            <p>异步执行，可查询进度，可取消</p>
+          </div>
+          <div class="panel__body">
+            <label class="field">
+              <span>并发数</span>
+              <input id="concurrency" type="number" min="1" max="20" value="2" />
+            </label>
+            <label class="field">
+              <span>任务数</span>
+              <input id="taskCount" type="number" min="1" max="20" value="3" />
+            </label>
+            <div class="hint">
+              批处理将使用“参数编辑”中的当前参数值；如需替换参数，请先修改再启动。
+            </div>
+            <div class="inline">
+              <button id="startBatch" class="btn primary">启动批处理</button>
+              <button id="cancelBatch" class="btn ghost" disabled>取消</button>
+            </div>
+            <div id="batchStatus" class="status"></div>
+            <div class="progress">
+              <div id="progressBar" class="progress__bar"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="results">
+          <div class="panel__header">
+            <h2>批处理输出</h2>
+            <p>展示任务进度与结果</p>
+          </div>
+          <div class="panel__body scroll">
+            <div id="resultsEmpty" class="empty">暂无结果</div>
+            <div id="resultsContainer" class="results"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js?v=20260128"></script>
+  </body>
+</html>

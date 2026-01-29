@@ -1,0 +1,221 @@
+{
+  "3fed1ac5-ea42-4275-b8c4-dd7a986f0620": {
+    "id": "3fed1ac5-ea42-4275-b8c4-dd7a986f0620",
+    "status": "completed",
+    "createdAt": 1769569570768,
+    "startedAt": 1769569570768,
+    "finishedAt": 1769569571144,
+    "updatedAt": 1769569571144,
+    "webappId": "2014967599553056770",
+    "total": 1,
+    "completed": 0,
+    "failed": 1,
+    "cancelRequested": false,
+    "results": [],
+    "failures": [
+      {
+        "taskIndex": 0,
+        "error": "Missing taskId"
+      }
+    ],
+    "taskStates": [
+      {
+        "status": "failed",
+        "taskId": null
+      }
+    ]
+  },
+  "3baad924-7767-46d3-b93b-9b6f62820fbe": {
+    "id": "3baad924-7767-46d3-b93b-9b6f62820fbe",
+    "status": "completed",
+    "createdAt": 1769569583724,
+    "startedAt": 1769569583724,
+    "finishedAt": 1769569584094,
+    "updatedAt": 1769569584094,
+    "webappId": "2014967599553056770",
+    "total": 1,
+    "completed": 0,
+    "failed": 1,
+    "cancelRequested": false,
+    "results": [],
+    "failures": [
+      {
+        "taskIndex": 0,
+        "error": "Missing taskId"
+      }
+    ],
+    "taskStates": [
+      {
+        "status": "failed",
+        "taskId": null
+      }
+    ]
+  },
+  "fbc02ca1-f592-4b8f-b9e7-886bda6407db": {
+    "id": "fbc02ca1-f592-4b8f-b9e7-886bda6407db",
+    "status": "completed",
+    "createdAt": 1769569617200,
+    "startedAt": 1769569617200,
+    "finishedAt": 1769569617547,
+    "updatedAt": 1769569617547,
+    "webappId": "2014967599553056770",
+    "total": 1,
+    "completed": 0,
+    "failed": 1,
+    "cancelRequested": false,
+    "results": [],
+    "failures": [
+      {
+        "taskIndex": 0,
+        "error": "Missing taskId"
+      }
+    ],
+    "taskStates": [
+      {
+        "status": "failed",
+        "taskId": null
+      }
+    ]
+  },
+  "01f72356-b6f9-4360-937e-0e0782d48aa8": {
+    "id": "01f72356-b6f9-4360-937e-0e0782d48aa8",
+    "status": "completed",
+    "createdAt": 1769569807866,
+    "startedAt": 1769569807866,
+    "finishedAt": 1769569808441,
+    "updatedAt": 1769569808441,
+    "webappId": "2014967599553056770",
+    "total": 1,
+    "completed": 0,
+    "failed": 1,
+    "cancelRequested": false,
+    "results": [],
+    "failures": [
+      {
+        "taskIndex": 0,
+        "error": "Missing taskId"
+      }
+    ],
+    "taskStates": [
+      {
+        "status": "failed",
+        "taskId": null
+      }
+    ]
+  },
+  "25298c1d-0561-4124-b87b-4723a7a8f33c": {
+    "id": "25298c1d-0561-4124-b87b-4723a7a8f33c",
+    "status": "completed",
+    "createdAt": 1769569959120,
+    "startedAt": 1769569959120,
+    "finishedAt": 1769569959464,
+    "updatedAt": 1769569959464,
+    "webappId": "2014967599553056770",
+    "total": 1,
+    "completed": 0,
+    "failed": 1,
+    "cancelRequested": false,
+    "results": [],
+    "failures": [
+      {
+        "taskIndex": 0,
+        "error": "Missing taskId"
+      }
+    ],
+    "taskStates": [
+      {
+        "status": "failed",
+        "taskId": null
+      }
+    ]
+  },
+  "b75ad2ea-10c1-46bf-a36e-376604eb8dc3": {
+    "id": "b75ad2ea-10c1-46bf-a36e-376604eb8dc3",
+    "status": "completed",
+    "createdAt": 1769570250426,
+    "startedAt": 1769570250426,
+    "finishedAt": 1769570250918,
+    "updatedAt": 1769570250918,
+    "webappId": "2014967599553056770",
+    "total": 1,
+    "completed": 0,
+    "failed": 1,
+    "cancelRequested": false,
+    "results": [],
+    "failures": [
+      {
+        "taskIndex": 0,
+        "error": "CORPAPIKEY_INSUFFICIENT_FUNDS"
+      }
+    ],
+    "taskStates": [
+      {
+        "status": "failed",
+        "taskId": null
+      }
+    ]
+  },
+  "5dc92f8c-d276-47d6-8610-6592ede0e034": {
+    "id": "5dc92f8c-d276-47d6-8610-6592ede0e034",
+    "status": "completed",
+    "createdAt": 1769570320304,
+    "startedAt": 1769570320304,
+    "finishedAt": 1769570320748,
+    "updatedAt": 1769570320748,
+    "webappId": "2014967599553056770",
+    "total": 1,
+    "completed": 0,
+    "failed": 1,
+    "cancelRequested": false,
+    "results": [],
+    "failures": [
+      {
+        "taskIndex": 0,
+        "error": "CORPAPIKEY_INSUFFICIENT_FUNDS"
+      }
+    ],
+    "taskStates": [
+      {
+        "status": "failed",
+        "taskId": null
+      }
+    ]
+  },
+  "3f368aa7-74e9-42c4-b427-a5ffd4a4e90d": {
+    "id": "3f368aa7-74e9-42c4-b427-a5ffd4a4e90d",
+    "status": "completed",
+    "createdAt": 1769570709752,
+    "startedAt": 1769570709752,
+    "finishedAt": 1769570756968,
+    "updatedAt": 1769570756968,
+    "webappId": "2014967599553056770",
+    "total": 1,
+    "completed": 1,
+    "failed": 0,
+    "cancelRequested": false,
+    "results": [
+      {
+        "taskIndex": 0,
+        "taskId": "2016351818510110721",
+        "outputs": [
+          {
+            "fileUrl": "https://rh-images.xiaoyaoyou.com/37e2201cca2f648dda3a0c26bc026575/output/audio/ComfyUI_00001_ioeux_1769570753.flac",
+            "fileType": "flac",
+            "taskCostTime": "45",
+            "nodeId": "7",
+            "thirdPartyConsumeMoney": null,
+            "consumeMoney": null,
+            "consumeCoins": "9"
+          }
+        ]
+      }
+    ],
+    "failures": [],
+    "taskStates": [
+      {
+        "status": "success",
+        "taskId": "2016351818510110721"
+      }
+    ]
+  }
+}
